@@ -2,7 +2,7 @@
 import requests
 from bs4 import BeautifulSoup
 
-CURRYS_URL = "https://www.currys.ie/gaming/consoles/consoles/ps5"
+CURRYS_URL = "https://www.currys.ie/products/sony-playstation-5-10292177.html"
 
 
 def inspect_currys_page():
